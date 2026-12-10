@@ -52,19 +52,25 @@ Backend work included:
 #### Partner Engineering and Science
 **Feb 2023 – Oct 2026**
 
-Platform supporting projects across multiple locations and the assignment of professionals based on project/service requirements.
+Platform supporting project management across multiple locations, customer workflows, service delivery, professional/assessor assignment, invoicing, and integrations with internal and external systems.
 
 Backend work included:
 
-- project and client workflows
-- professional/assessor assignment
-- invoice-related functionality
-- APIs and system integrations
-- analysis of requirements and technical solutions
-- code reviews and production troubleshooting
-- bulk audit/versioning work
-- diagnosing synchronization issues between relational data and OpenSearch
-- background reindexing and idempotent processing for large datasets
+- building and maintaining project, client, location, and assessor-related workflows
+- supporting assignment of consultants/professionals based on project and service requirements
+- developing and maintaining invoice-related flows and related financial/process integrations
+- maintaining integrations that synchronized data across internal applications and external services
+- analyzing requirements, evaluating implementation alternatives, documenting recommendations, and translating business needs into backend solutions
+- investigating and resolving complex production issues across Rails application code, APIs, background jobs, relational databases, and integrations
+- reviewing code, improving maintainability, and validating changes with automated tests
+- implementing audit/versioning support for bulk operations that bypassed normal ActiveRecord callbacks
+- identifying records that were not being versioned correctly and tracing the issue through bulk update paths
+- diagnosing inconsistencies between the relational database and OpenSearch caused by operations that bypassed indexing callbacks
+- designing background reindexing flows to restore consistency between database records and the search index
+- handling idempotency and concurrency concerns so large reprocessing/reindexing operations could be retried safely
+- building a review interface around generated versions to improve visibility into bulk changes
+- supporting multiple versions of application/integration behavior during maintenance and troubleshooting
+- using AI-assisted development as a productivity tool while keeping full ownership of implementation, review, validation, and final technical decisions
 
 Technologies used across these assignments included **Ruby 3.1, Rails 7 / 8.0.1, PostgreSQL, REST APIs, background jobs, and search/indexing infrastructure**.
 
