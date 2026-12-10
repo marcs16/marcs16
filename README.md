@@ -36,19 +36,6 @@ Main responsibilities included:
 - troubleshooting complex issues across application code, databases, APIs, and integrations
 - using AI-assisted development tools while retaining full ownership through review, testing, and validation
 
-#### Nowsta
-**Apr 2022 – Jan 2023**
-
-Workforce-management platform for event staffing, from worker assignment and scheduling through operational workflows and payment-related processes.
-
-Backend work included:
-
-- scheduling and shift-related functionality
-- break-management workflows
-- invoice-related features
-- integrations with external/internal services
-- maintenance, debugging, and production support
-
 #### Partner Engineering and Science
 **Feb 2023 – Oct 2026**
 
@@ -71,6 +58,20 @@ Backend work included:
 - building a review interface around generated versions to improve visibility into bulk changes
 - supporting multiple versions of application/integration behavior during maintenance and troubleshooting
 - using AI-assisted development as a productivity tool while keeping full ownership of implementation, review, validation, and final technical decisions
+
+
+#### Nowsta
+**Apr 2022 – Jan 2023**
+
+Workforce-management platform for event staffing, from worker assignment and scheduling through operational workflows and payment-related processes.
+
+Backend work included:
+
+- scheduling and shift-related functionality
+- break-management workflows
+- invoice-related features
+- integrations with external/internal services
+- maintenance, debugging, and production support
 
 Technologies used across these assignments included **Ruby 3.1, Rails 7 / 8.0.1, PostgreSQL, REST APIs, background jobs, and search/indexing infrastructure**.
 
