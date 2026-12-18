@@ -133,6 +133,14 @@ Technologies included **Ruby 2.5.1, Rails 5.2, PostgreSQL, jQuery, Ubuntu**, and
 
 ## Selected public projects
 
+### [Link Box](https://github.com/marcs16/link_box)
+
+Rails 8 API for digital resource management featuring idempotent bulk updates, asynchronous JSON/CSV exports, search, cached GraphQL integration, PostgreSQL constraints, RSpec and CI.
+
+### [Twitter Bookmarks](https://github.com/marcs16/twitter_bookmarks)
+
+Twitter/X integration project using OAuth, Twitter API v2, bookmark retrieval/filtering, and Stripe subscription gating.
+
 ### [APS](https://github.com/marcs16/aps)
 
 Internal administrative Rails application modernized from an older Rails codebase to Ruby 3.1.7 / Rails 6.1.7.10 with stronger validation, authorization, testing, environment-based configuration, reproducible seeds, and CI.
@@ -140,10 +148,6 @@ Internal administrative Rails application modernized from an older Rails codebas
 ### [Test API](https://github.com/marcs16/test_api)
 
 Rails API demonstrating versioned endpoints, service objects, transactions, pagination, serialization, background jobs, external API integration, RSpec, OpenAPI/Rswag documentation, and GitHub Actions.
-
-### [Twitter Bookmarks](https://github.com/marcs16/twitter_bookmarks)
-
-Twitter/X integration project using OAuth, Twitter API v2, bookmark retrieval/filtering, and Stripe subscription gating.
 
 ### [ColPayment](https://github.com/marcs16/colpayment)
 
